@@ -1,0 +1,6 @@
+FROM golang:latest
+
+WORKDIR /app
+COPY . /app/
+EXPOSE 8082
+ENTRYPOINT [ "go", "run", "." ]
